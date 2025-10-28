@@ -1,0 +1,14 @@
+{
+  "preciosBase": {
+    "post": { "base": 2000, "porHora": 800 },
+    "reel": { "base": 3000, "porHora": 1200 },
+    "story": { "base": 1500, "porHora": 600 }
+  },
+  "extrasCatalogo": [
+    { "id": "urgente", "nombre": "Entrega urgente (48h)", "precio": 1800 },
+    { "id": "revisiones", "nombre": "Revisiones extra (+2)", "precio": 900 },
+    { "id": "locucion", "nombre": "Locución/voz en off", "precio": 2200 },
+    { "id": "rodaje", "nombre": "Rodaje/filmación", "precio": 3500 },
+    { "id": "locacion", "nombre": "Alquiler locación", "precio": 5000 }
+  ]
+}
